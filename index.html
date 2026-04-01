@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurex | Wines & Liquors Store</title>
+  <meta name="description" content="Aurex Wines & Liquors Store storefront with smooth animations, elegant product display, and WhatsApp cart checkout." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor-glow"></div>
+
+  <header class="site-header glass">
+    <div class="container nav-wrap">
+      <a href="#hero" class="brand">
+        <div class="brand-logo" aria-hidden="true">A</div>
+        <div>
+          <span class="brand-name">Aurex</span>
+          <small>Wines & Liquors Store</small>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="#collection">Collection</a>
+        <a href="#experience">Experience</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="cart-toggle" id="cartToggle" aria-label="Open cart">
+        Cart
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Drink Exceptionally</span>
+          <h1>Fine Wine, Rare Champagne & Premium Spirits.</h1>
+          <p>
+            Aurex supplies luxury wine and champagne to individuals, private clients, and companies. Retail, wholesale, and curated private sourcing.
+
+          </p>
+
+          <div class="hero-actions">
+            <a href="#collection" class="btn btn-gold">Shop Collection</a>
+            <a href="#contact" class="btn btn-dark">Speak to Aurex</a>
+          </div>
+<!--
+          <div  class="hero-stats">
+            <div class="stat glass">
+              <strong>Fast</strong>
+              <span>WhatsApp order flow</span>
+            </div>
+            <div class="stat glass">
+              <strong>Elegant</strong>
+              <span>Smooth premium animations</span>
+            </div>
+            <div class="stat glass">
+              <strong>Editable</strong>
+              <span>Swap products, logo, prices</span>
+            </div>
+          </div>
+        </div> -->
+
+        <div class="hero-visual reveal">
+          <div class="hero-frame glass">
+            <img src="assets/IMG_11.jpeg" alt="Mirador" />
+            <div class="floating-card glass">
+              <span>Signature Collection</span>
+              <strong>Now available for direct enquiries</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="eyebrow">The Aurex Experience</span>
+          <h2>Built to feel rich, modern, and effortlessly premium.</h2>
+        </div>
+<!--
+        <div class="feature-grid">
+          <article class="feature glass reveal">
+            <h3>Smooth visual movement</h3>
+            <p>Layered gradients, elegant hover states, reveal animations, and polished transitions.</p>
+          </article>
+          <article class="feature glass reveal">
+            <h3>Product-first layout</h3>
+            <p>Dedicated space for brand logo, hero image, featured items, and premium product displays.</p>
+          </article>
+          <article class="feature glass reveal">
+            <h3>Direct order handling</h3>
+            <p>Customers add products to cart and send a formatted order message directly to WhatsApp.</p>
+          </article>
+        </div>
+      </div>
+    -->
+    </section>
+
+    <section id="collection" class="section collection-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Curated Collection</span>
+          <h2>Featured products</h2>
+          <p>We go the extra mile in offering not only Featured Products but also alcoholic beverages and limited-edition wines, spirits for the experienced connoisseurs.</p>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <article class="product-card glass reveal" data-id="1" data-name="Volcan Cristalino" data-price="105800">
+            <div class="product-media">
+              <img src="assets/IMG_1.jpeg" alt="Volcan Cristalino" />
+            </div>
+            <div class="product-body">
+              <span class="tag">Featured</span>
+              <h3>Volcan Cristalino</h3>
+              <p>Premium silky texture with flavors of caramel, vanilla, dark chocolate, tobacco, and dried fruits, balanced with sweet cooked agave.</p>
+              <div class="product-footer">
+                <strong>₦105,800</strong>
+                <button class="btn btn-gold add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card glass reveal" data-id="2" data-name="Monkey Shoulder" data-price="38,658">
+            <div class="product-media">
+              <img src="assets/IMG_2.jpeg" alt="Monkey Shoulder" />
+            </div>
+            <div class="product-body">
+              <span class="tag">Giftable</span>
+              <h3>Monkey Shoulder</h3>
+              <p>Known for being smooth, rich, and creamy with notes of vanilla, honey, marmalade, and spiced oak.</p>
+              <div class="product-footer">
+                <strong>₦38,658</strong>
+                <button class="btn btn-gold add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card glass reveal" data-id="3" data-name="Glenmorangie 12YRS" data-price="55895">
+            <div class="product-media">
+              <img src="assets/IMG_3.jpeg" alt="Glenmorangie 12YRS" />
+            </div>
+            <div class="product-body">
+              <span class="tag">Fresh</span>
+              <h3>Glenmorangie 12YRS</h3>
+              <p>Radiates with raisins, honeycomb and chocolate-covered hazelnuts lightened by cinnamon breezes.</p>
+              <div class="product-footer">
+                <strong>₦55,895</strong>
+                <button class="btn btn-gold add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card glass reveal" data-id="4" data-name="Blue Nun Pink Ice" data-price="14000">
+            <div class="product-media">
+              <img src="assets/IMG_4.jpeg" alt="Blue Nun Pink Ice" />
+            </div>
+            <div class="product-body">
+              <span class="tag">Bundle</span>
+              <h3>Blue Nun Pink Ice</h3>
+              <p>Soft, sweet, and fruity with intense grape aromas..</p>
+              <div class="product-footer">
+                <strong>₦14,000</strong>
+                <button class="btn btn-gold add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card glass reveal" data-id="5" data-name="Glenmorangie 18Yrs" data-price="139000">
+            <div class="product-media">
+              <img src="assets/IMG_5.jpeg" alt="Glenmorangie 18Yrs"/>
+            </div>
+            <div class="product-body">
+              <span class="tag">Limited</span>
+              <h3>Glenmorangie 18Yrs</h3>
+              <p>A premium rosé-inspired non-alcoholic concept with a clean, celebratory, luxury-led feel.</p>
+              <div class="product-footer">
+                <strong>₦139,000</strong>
+                <button class="btn btn-gold add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card glass reveal" data-id="6" data-name="The whistler Irish whiskey" data-price="45197">
+            <div class="product-media">
+              <img src="assets/IMG_6.jpeg" alt="The whistler Irish whiskey" />
+            </div>
+            <div class="product-body">
+              <span class="tag">Premium</span>
+              <h3>The whistler Irish whiskey</h3>
+              <p>This whiskey has a delicious apple nose and a luxurious cream body underneath. A delightful drinkable whiskey!</p>
+              <div class="product-footer">
+                <strong>₦45,197</strong>
+                <button class="btn btn-gold add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">EXPLORE</span>
+          <h2>Quick glance to AUREX gallery</h2>
+          <p>We have the most popular drinks in Lagos and Nigeria at large. We go the extra mile in offering only the best seller alcoholic beverages but limited-edition wines and spirits for the experienced connoisseurs.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-card glass tall reveal"><img src="assets/IMG_7.jpeg" alt="Gallery placeholder 1"></div>
+          <div class="gallery-card glass reveal"><img src="assets/IMG_8.jpeg" alt="Gallery placeholder 2"></div>
+          <div class="gallery-card glass reveal"><img src="assets/IMG_9.jpeg" alt="Gallery placeholder 3"></div>
+          <div class="gallery-card glass wide reveal"><img src="assets/IMG_10.jpeg" alt="Gallery placeholder 4"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <span class="eyebrow">Contact Aurex</span>
+          <h2>Ready to Make enquiries.</h2>
+         <p>
+         
+           
+          </p>
+         
+        </div>
+
+        <div class="contact-card glass reveal">
+          <h3>Contact details</h3>
+          <ul>
+            <li><strong>Brand:</strong> Aurex Wines & Liquors Store</li>
+            <li><strong>Email:</strong> Aurexreserves@gmail.com</li>
+            <li><strong>Address:</strong> 1a, Johnson street, Onike, Yaba, Lagos</li>
+            <li><strong>Logo slot:</strong> Replace the “A” brand mark</li>
+          </ul>
+          <button class="btn btn-gold full" id="contactWhatsApp">Chat on WhatsApp</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-panel" id="cartPanel" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="close-cart" id="closeCart" aria-label="Close cart">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <p class="empty-cart">Your cart is empty.</p>
+    </div>
+
+    <div class="cart-summary">
+      <div class="summary-row">
+        <span>Total</span>
+        <strong id="cartTotal">₦0</strong>
+      </div>
+      <button class="btn btn-gold full" id="checkoutWhatsApp">Send Cart to WhatsApp</button>
+      <button class="btn btn-dark full" id="clearCart">Clear Cart</button>
+    </div>
+  </aside>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© 2026 Aurex. Premium storefront concept.</p>
+      <p>Edit text, logo, products, images, and WhatsApp number in VS Code.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
