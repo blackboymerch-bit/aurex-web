@@ -57,7 +57,7 @@ button { font: inherit; cursor: pointer; border: none; }
 .brand-logo {
   width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center;
   font-family: "Cormorant Garamond", serif; font-size: 1.6rem; font-weight: 700;
-  color: #111; background: linear-gradient(135deg, var(--gold-soft), var(--gold));
+  color: #111; background: linear-gradient(135deg, var(--black-soft), var(--gold));
 }
 
 .brand-name {
